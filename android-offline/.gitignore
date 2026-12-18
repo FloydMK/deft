@@ -1,0 +1,10 @@
+/.gradle/
+/build/
+/local.properties
+/libs/
+/src/main/assets/fluid/
+/src/androidTest/assets/
+*.jks
+*.keystore
+*.apk
+*.aar

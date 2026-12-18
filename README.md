@@ -1,3 +1,7 @@
+> **Deft CZ 0.2 · česká offline verze pro Android**
+>
+> Tato větev přidává [samostatný nativní cíl a návod](android-offline/README.md). Používá Fluid Speech Pro a omezenou sadu povelů. Původní aplikace Expo, postup instalace a odkazy na vydání uvedené níže patří k výchozímu projektu Deft. APK z jeho Releases českou verzi neobsahuje.
+
 <p align="center">
   <img src="./assets/deft-logo.png" alt="Deft" width="180" />
 </p>
